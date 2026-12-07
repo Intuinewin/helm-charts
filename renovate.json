@@ -49,7 +49,7 @@
       "matchFileNames": [
         "/(^|/)Chart\\.yaml$/"
       ],
-      "additionalBranchPrefix": "{{baseDir}}-",
+      "additionalBranchPrefix": "{{packageFileDir}}-",
       "bumpVersions": [
         {
           "filePatterns": [
