@@ -1,6 +1,6 @@
 {
   "extends": [
-    "config:recommended"
+    "https://gitlab.intuinewin.dev/intuinewin/infrastructure/-/raw/main/renovate-presets.json"
   ],
   "prConcurrentLimit": 0,
   "prHourlyLimit": 0,
