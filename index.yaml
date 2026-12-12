@@ -2,6 +2,17 @@ apiVersion: v1
 entries:
   firezone:
   - apiVersion: v2
+    appVersion: 5b2b108f66597a27e8f71b2541dd982ed8a416d9
+    created: "2026-12-12T12:49:51.001065786Z"
+    description: A Helm chart for deploying firezone
+    digest: d1e5413ffdd637c9db4a02e41add8ea6ff3f0c64b72ae58b0a4531570d785703
+    icon: https://raw.githubusercontent.com/firezone/firezone/main/website/public/images/logo-main.svg
+    name: firezone
+    type: application
+    urls:
+    - https://github.com/Intuinewin/helm-charts/releases/download/firezone-0.57.0/firezone-0.57.0.tgz
+    version: 0.57.0
+  - apiVersion: v2
     appVersion: 4f2352fd6ee16491985f223ca4660fb33094f8b4
     created: "2026-11-16T19:57:36.637490422Z"
     description: A Helm chart for deploying firezone
@@ -1280,6 +1291,17 @@ entries:
     version: 0.2.0
   firezone-relay:
   - apiVersion: v2
+    appVersion: 5b2b108f66597a27e8f71b2541dd982ed8a416d9
+    created: "2026-12-12T12:49:51.200950526Z"
+    description: A Helm chart for deploying a firezone relay
+    digest: f26433c156b61ded659b11616ff8c36872dd73f809f4f417f8d99dc25ec1dabf
+    icon: https://raw.githubusercontent.com/firezone/firezone/main/website/public/images/logo-main.svg
+    name: firezone-relay
+    type: application
+    urls:
+    - https://github.com/Intuinewin/helm-charts/releases/download/firezone-relay-0.55.0/firezone-relay-0.55.0.tgz
+    version: 0.55.0
+  - apiVersion: v2
     appVersion: 229ac31b37b5fbde2961e7f87df8181abd7fd46f
     created: "2026-10-24T17:05:10.948925993Z"
     description: A Helm chart for deploying a firezone relay
@@ -1983,4 +2005,4 @@ entries:
     urls:
     - https://github.com/Intuinewin/helm-charts/releases/download/firezone-relay-0.2.0/firezone-relay-0.2.0.tgz
     version: 0.2.0
-generated: "2026-11-16T19:57:36.638032672Z"
+generated: "2026-12-12T12:49:51.201331457Z"
