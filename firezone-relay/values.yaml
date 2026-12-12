@@ -32,9 +32,9 @@ config:
   listenPort: 3478
   # Firezone relay supports OpenTelemetry for both traces and metrics.
   otlp:
-    # Firezone relay only supports GRPC endpoint
-    # Example value: localhost:4317
-    endpoint:
+    # Firezone only supports HTTP endpoint
+    # Example value: http://localhost:4318/v1/metrics
+    metricsEndpoint:
 
 revisionHistoryLimit: 10
 

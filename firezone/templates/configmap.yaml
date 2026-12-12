@@ -10,8 +10,11 @@ data:
   # Elixir Logger
   LOG_LEVEL: {{ .Values.global.logLevel }}
   # OTLP
-  {{- if .Values.global.otlp.endpoint }}
-  OTLP_ENDPOINT: {{ .Values.global.otlp.endpoint }}
+  {{- if .Values.global.otlp.tracesEndpoint }}
+  OTLP_TRACES_ENDPOINT: {{ .Values.global.otlp.tracesEndpoint }}
+  {{- end }}
+  {{- if .Values.global.otlp.metricsEndpoint }}
+  OTLP_METRICS_ENDPOINT: {{ .Values.global.otlp.metricsEndpoint }}
   {{- end }}
   # Email
   OUTBOUND_EMAIL_ADAPTER: {{ .Values.global.email.adapter }}
@@ -44,5 +47,4 @@ data:
   ERLANG_CLUSTER_ADAPTER_CONFIG: {{ .Values.global.erlangCluster.custom.opts }}
   {{- end }}
   CLUSTER_DOMAIN: {{ .Values.clusterDomain }}
-  CHANGES_REPLICATION_ENABLED: "true"
-  CHANGE_LOGS_REPLICATION_ENABLED: "true"
+  DEVICE_CA_KEY_STORAGE: "db"
