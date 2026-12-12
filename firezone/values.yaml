@@ -23,8 +23,9 @@ global:
   # Firezone supports OpenTelemetry for metrics and traces.
   otlp:
     # Firezone only supports HTTP endpoint
-    # Example value: http://localhost:4318
-    endpoint:
+    # Example value: http://localhost:4318/v1/metrics / http://localhost:4318/v1/traces
+    metricsEndpoint:
+    tracesEndpoint:
 
   # Postgres database configuration
   database:

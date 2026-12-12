@@ -10,9 +10,11 @@ data:
   # Elixir Logger
   LOG_LEVEL: {{ .Values.global.logLevel }}
   # OTLP
-  {{- if .Values.global.otlp.endpoint }}
-  OTLP_TRACES_ENDPOINT: {{ .Values.global.otlp.endpoint }}
-  OTLP_METRICS_ENDPOINT: {{ .Values.global.otlp.endpoint }}
+  {{- if .Values.global.otlp.tracesEndpoint }}
+  OTLP_TRACES_ENDPOINT: {{ .Values.global.otlp.tracesEndpoint }}
+  {{- end }}
+  {{- if .Values.global.otlp.metricsEndpoint }}
+  OTLP_METRICS_ENDPOINT: {{ .Values.global.otlp.metricsEndpoint }}
   {{- end }}
   # Email
   OUTBOUND_EMAIL_ADAPTER: {{ .Values.global.email.adapter }}
