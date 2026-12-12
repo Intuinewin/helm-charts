@@ -839,6 +839,17 @@ entries:
     version: 0.2.0
   firezone-gateway:
   - apiVersion: v2
+    appVersion: 1.6.6
+    created: "2026-12-12T12:51:17.288094518Z"
+    description: A Helm chart for deploying a firezone gateway
+    digest: 72add7e84bc1d38e4e4cbe38c0f5fde9769090cbe80fdd43b7c854eb7e0007db
+    icon: https://raw.githubusercontent.com/firezone/firezone/main/website/public/images/logo-main.svg
+    name: firezone-gateway
+    type: application
+    urls:
+    - https://github.com/Intuinewin/helm-charts/releases/download/firezone-gateway-0.36.0/firezone-gateway-0.36.0.tgz
+    version: 0.36.0
+  - apiVersion: v2
     appVersion: 1.6.4
     created: "2026-11-01T19:31:07.910382988Z"
     description: A Helm chart for deploying a firezone gateway
@@ -2005,4 +2016,4 @@ entries:
     urls:
     - https://github.com/Intuinewin/helm-charts/releases/download/firezone-relay-0.2.0/firezone-relay-0.2.0.tgz
     version: 0.2.0
-generated: "2026-12-12T12:49:51.201331457Z"
+generated: "2026-12-12T12:51:17.289005777Z"
