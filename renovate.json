@@ -5,14 +5,7 @@
   "prConcurrentLimit": 0,
   "prHourlyLimit": 0,
   "customDatasources": {
-    "firezone-portal": {
-      "defaultRegistryUrlTemplate": "https://www.firezone.dev/api/releases",
-      "format": "json",
-      "transformTemplates": [
-        "{\"releases\":[{\"version\":\"1.0.0\",\"digest\":{{packageName}},\"sourceUrl\":$join([\"https://github.com/firezone/firezone/commit/\",{{packageName}}])}],\"sourceUrl\": \"https://github.com/firezone/firezone\",\"homepage\": \"https://www.firezone.dev/\"}"
-      ]
-    },
-    "firezone": {
+    "firezone-apps": {
       "defaultRegistryUrlTemplate": "https://www.firezone.dev/api/releases",
       "format": "json",
       "transformTemplates": [

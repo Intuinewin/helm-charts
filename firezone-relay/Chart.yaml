@@ -1,7 +1,7 @@
 apiVersion: v2
 name: firezone-relay
 version: 0.55.0
-# renovate-digest: datasource=custom.firezone-portal depName=portal
+# renovate-digest: datasource=custom.firezone depName=portal
 appVersion: 5b2b108f66597a27e8f71b2541dd982ed8a416d9
 type: application
 description: A Helm chart for deploying a firezone relay
