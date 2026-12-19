@@ -1,8 +1,8 @@
 apiVersion: v2
 name: firezone-relay
-version: 0.55.0
+version: 0.56.0
 # renovate-digest: datasource=custom.firezone depName=portal
-appVersion: 5b2b108f66597a27e8f71b2541dd982ed8a416d9
+appVersion: 3467b442befd75fdacfc05e56de3a35f6162efa3
 type: application
 description: A Helm chart for deploying a firezone relay
 icon: https://raw.githubusercontent.com/firezone/firezone/main/website/public/images/logo-main.svg
